@@ -1,0 +1,6 @@
+case,clip_vs_input,delta_vs_easy_clean,vs_input_front,vs_input_right,vs_input_back,vs_input_left
+ball_plain,0.87,0.0209,0.9103,0.8663,0.9119,0.7915
+basketball,0.8203,-0.0288,0.8399,0.8003,0.8427,0.7983
+dice,0.8996,0.0505,0.9081,0.9129,0.893,0.8842
+ice_cube,0.8281,-0.0209,0.8068,0.8634,0.8732,0.7693
+kettle_steel,0.8444,-0.0046,0.9105,0.7028,0.9324,0.8321
