@@ -196,13 +196,13 @@ Unlike region editing, which keeps the geometry fixed and repaints only the stru
 #v(-0.3em)
 #figure(
   table(
-    columns: (auto, auto, 1fr),
-    align: (center, center, left),
-    table.header([*Member*], [*Student ID*], [*Contribution*]),
-    [鄭名翔], [113950011], [Data augmentation experiments, Report refinement],
-    [張媛婷], [113950020], [Limitation analysis (complicated texture & text), Report refinement],
-    [司徒立中], [111550159], [SLAT downstream pipeline (Restyle / Region Editing), Report writing],
-    [何義翔], [111550106], [Inpainting & Morph implementation, Asset collection],
-    [曾紹幃], [111550040], [RePaint integration & Result visualization, Report refinement],
+    columns: (auto, 1fr),
+    align: (center, left),
+    table.header([*Member*], [*Contribution*]),
+    [鄭名翔], [Data augmentation experiments, Report refinement],
+    [張媛婷], [Limitation analysis (complicated texture & text), Report refinement],
+    [司徒立中], [SLAT downstream pipeline (Restyle / Region Editing), Report writing],
+    [何義翔], [Inpainting & Morph implementation, Asset collection],
+    [曾紹幃], [RePaint integration & Result visualization, Report refinement],
   ),
 )
